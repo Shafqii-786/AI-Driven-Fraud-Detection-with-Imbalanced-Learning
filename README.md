@@ -44,7 +44,8 @@ Accuracy is reported for reference only. Primary metrics are:
 - **Threshold Tuning (0.3, 0.4, 0.5)** to improve Fraud Recall
 
 ## 5. Results
-![Fraud Results](fraud_results.png)
+
+![Feature Importance](fraud_comparison.png)
 
 ### 5.1 Classification Performance
 The model achieves strong separation between classes, with PR-AUC used as the primary evaluation metric.
