@@ -52,6 +52,7 @@ Accuracy is reported for reference only. Primary metrics are:
 | Random Forest | 0.603 | 0.482 |
 | XGBoost | 0.613 | 0.436 |
 
+XGBoost achieved the highest PR-AUC (0.613), while Random Forest achieved the highest Recall (0.482).
 ### 5.1 Classification Performance
 The model achieves strong separation between classes, with PR-AUC used as the primary evaluation metric.
 
