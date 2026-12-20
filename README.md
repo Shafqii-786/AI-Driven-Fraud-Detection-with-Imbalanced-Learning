@@ -46,6 +46,11 @@ Accuracy is reported for reference only. Primary metrics are:
 ## 5. Results
 
 ![Feature Importance](fraud_comparison.png)
+| Model | PR-AUC | Recall @ 0.3 Threshold |
+| :--- | :--- | :--- |
+| Logistic Regression | 0.361 | 0.273 |
+| Random Forest | 0.603 | 0.482 |
+| XGBoost | 0.613 | 0.436 |
 
 ### 5.1 Classification Performance
 The model achieves strong separation between classes, with PR-AUC used as the primary evaluation metric.
